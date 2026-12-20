@@ -1,0 +1,12 @@
+data/
+private_checkpoints/
+*.zip
+*.npy
+*.pkl
+*.joblib
+*.pt
+*ISCX.csv
+error_review.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
