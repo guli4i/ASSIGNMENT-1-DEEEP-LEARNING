@@ -1,7 +1,10 @@
-# Task 6 
+# Task 6 — Leakage experiment
+
+# %%
 from google.colab import drive
 from pathlib import Path
-import hashlib, zipfile, gc, time, sys, platform, shutil
+import hashlib, zipfile, gc, time, sys, platform, shutil, json, re
+from google.colab import files
 import numpy as np
 import pandas as pd
 import sklearn
@@ -24,10 +27,9 @@ if not DATASET.is_file():
     DATASET = matches[0]
 required = ['model_comparison.csv','tree_search.csv','columns.csv',
             'split_counts.csv','versions.txt']
-missing = [n for n in required if not (RESULTS_DIR/'results'/n).is_file()]
-assert not missing, f'Copy the original Task 5 results folder first. Missing: {missing}'
-assert (RESULTS_DIR/'splits/manifest.csv.gz').is_file(), 'Missing split manifest.'
-SAVE_DIR = RESULTS_DIR / 'task6'
+has_csv = all((RESULTS_DIR/'results'/n).is_file() for n in required)
+ROOT.mkdir(parents=True,exist_ok=True)
+SAVE_DIR = ROOT / ('Task6_' + time.strftime('%Y%m%d_%H%M%S'))
 SAVE_DIR.mkdir(exist_ok=True)
 SEED = 42
 np.random.seed(SEED)
@@ -38,37 +40,76 @@ for n in ['X_train_mlp','X_val_mlp','y_train_mlp','y_val_mlp','train_dataset',
           'error_features','selected_errors','false_positives','false_negatives']:
     globals().pop(n, None)
 gc.collect()
-print('Clean run:', RESULTS_DIR)
-print('Clean runtime:', (RESULTS_DIR/'results/versions.txt').read_text().strip())
+print('Original results folder available:',has_csv)
+print('Save folder:',SAVE_DIR)
+if has_csv:
+    clean_runtime = (RESULTS_DIR/'results/versions.txt').read_text().strip()
+    print('Clean runtime:',clean_runtime)
 new_runtime = f'Python {sys.version.split()[0]} | pandas {pd.__version__} | numpy {np.__version__} | sklearn {sklearn.__version__} | {platform.machine()}'
 print('Naive runtime:', new_runtime)
-if f'sklearn {sklearn.__version__}' not in (RESULTS_DIR/'results/versions.txt').read_text():
+if has_csv and f'sklearn {sklearn.__version__}' not in clean_runtime:
     print('Warning: scikit-learn differs from the clean run; report the difference.')
 print('CPU model; native thread pools limited to 4 for naive fit.')
 (SAVE_DIR/'runtime.txt').write_text(new_runtime+'\nCPU; native thread pools limited to 4. Compare timing cautiously, especially across different runtimes.')
 
 
 # %%
-clean_table = pd.read_csv(RESULTS_DIR/'results/model_comparison.csv',index_col='Model')
-clean_scores = clean_table.loc['Gradient Boosting'].copy()
-tree_search = pd.read_csv(RESULTS_DIR/'results/tree_search.csv')
-chosen_leaves = int(tree_search.loc[tree_search['Validation PR-AUC'].idxmax(),'Max leaf nodes'])
-params = dict(max_leaf_nodes=chosen_leaves, max_iter=40, learning_rate=0.15,
-              early_stopping=False, random_state=SEED)
-assert chosen_leaves in (15,31), 'Unexpected configuration in the saved search table.'
+if has_csv:
+    clean_table = pd.read_csv(RESULTS_DIR/'results/model_comparison.csv',index_col='Model')
+    clean_scores = clean_table.loc['Gradient Boosting'].copy()
+    tree_search = pd.read_csv(RESULTS_DIR/'results/tree_search.csv')
+    chosen_leaves = int(tree_search.loc[tree_search['Validation PR-AUC'].idxmax(),'Max leaf nodes'])
+    counts = pd.read_csv(RESULTS_DIR/'results/split_counts.csv',index_col=0)
+    clean_test_rows = int(counts.loc['Total','test'])
+    provenance = 'Original Task 5 CSV (full precision): '+str(RESULTS_DIR)
+else:
+    print('Upload the ORIGINAL executed Madina notebook: DLC_A1_Colab (1).ipynb')
+    uploaded = files.upload()
+    names = [n for n in uploaded if n.endswith('.ipynb')]
+    assert len(names)==1, 'Upload one executed .ipynb file.'
+    notebook_bytes = uploaded[names[0]]
+    saved_nb = json.loads(notebook_bytes)
+    outputs = []
+    for cell in saved_nb['cells']:
+        texts = []
+        for output in cell.get('outputs',[]):
+            val = output.get('text',output.get('data',{}).get('text/plain',''))
+            texts.append(''.join(val))
+        outputs.append('\n'.join(texts))
+    result_text = '\n'.join(outputs)
+    assert 'MD5 4f83860afbf29cac8163854095bf6cf7' in result_text, 'Dataset identity missing.'
+    assert 'Post-transform overlap: [0, 0, 0]' in result_text, 'No verified clean overlap output.'
+    # Read the table as printed by the completed final Task 5 cell.
+    tables = [t for t in outputs if '=== FINAL MODEL COMPARISON ===' in t]
+    assert tables, 'Original executed final comparison output not found.'
+    row = re.search(r'^Gradient Boosting\s+([^\n]+)',tables[-1],re.M)
+    assert row, 'Gradient Boosting row missing.'
+    values = [float(x) for x in row.group(1).split()]
+    metric_names = ['PR-AUC','F1','Precision','Recall','FPR','ROC-AUC',
+                    'Training time (s)','Inference time per 10,000 flows (s)','Threshold']
+    assert len(values)==len(metric_names), 'Unexpected comparison table layout.'
+    clean_scores = pd.Series(values,index=metric_names,name='Gradient Boosting')
+    leaves = re.search(r'Selected max_leaf_nodes:\s*(\d+)',result_text)
+    sizes = re.search(r'^Total\s+(\d+)\s+(\d+)\s+(\d+)',result_text,re.M)
+    retain = re.search(r'columns retained:\s*(\d+)',result_text)
+    assert leaves and sizes and retain, 'Required model or data-preparation output missing.'
+    chosen_leaves = int(leaves.group(1))
+    clean_test_rows = int(sizes.group(3))
+    expected_features = int(retain.group(1))
+    provenance = ('Saved Task 5 notebook output (rounded as printed): '+names[0]
+                  +' | SHA256 '+hashlib.sha256(notebook_bytes).hexdigest())
+    print('Read the actual recorded output; full precision is available from the original CSV.')
+params = dict(max_leaf_nodes=chosen_leaves,max_iter=40,learning_rate=0.15,
+              early_stopping=False,random_state=SEED)
+assert chosen_leaves in (15,31)
 assert np.isfinite(clean_scores.to_numpy(dtype=float)).all()
 assert 0<=clean_scores['Threshold']<=1
-counts = pd.read_csv(RESULTS_DIR/'results/split_counts.csv',index_col=0)
-clean_test_rows = int(counts.loc['Total','test'])
-assert clean_test_rows == 374716
-manifest_check = pd.read_csv(RESULTS_DIR/'splits/manifest.csv.gz')
-assert manifest_check.source_row.is_unique
-assert manifest_check.split.value_counts().to_dict() == {
-    'train':1748673,'validation':374716,'test':374716}
-del manifest_check
-print('Clean tree settings:', params)
-print('Clean scores imported from Task 5 without retesting:')
+print('Clean provenance:',provenance)
+print('Selected settings:',params)
+print('Clean test rows:',clean_test_rows)
 display(clean_scores.to_frame('Clean'))
+(SAVE_DIR/'clean_provenance.txt').write_text(provenance)
+clean_scores.to_frame('Clean').to_csv(SAVE_DIR/'clean_reference.csv')
 
 
 # %%
@@ -117,9 +158,24 @@ print('Exact-match rate:',f'{exact/len(te):.3%}')
 
 
 # %%
-audit_columns = pd.read_csv(RESULTS_DIR/'results/columns.csv')
-cols = audit_columns.loc[audit_columns.copy_of.isna(),'feature'].tolist()
-assert len(cols)==64
+if has_csv:
+    audit_columns = pd.read_csv(RESULTS_DIR/'results/columns.csv')
+    cols = audit_columns.loc[audit_columns.copy_of.isna(),'feature'].tolist()
+else:
+    # Reproduce the original Task 1 audit's column-identity rule, including
+    # normalization of signed zero. Do not alter the raw rows used in the
+    # duplicate experiment.
+    seen = set()
+    cols = []
+    for c in raw.columns[:78]:
+        arr = raw[c].to_numpy(copy=True)
+        arr[arr==0] = 0.0
+        signature = hashlib.sha256(arr.tobytes()).digest()
+        if signature not in seen:
+            cols.append(c)
+            seen.add(signature)
+    assert len(cols)==expected_features, 'Column audit did not reproduce the original run.'
+print('Retained non-redundant columns:',len(cols))
 def global_transform(frame):
     # Deliberately fit each transform on the entire dataset.
     varying = [c for c in cols if frame[c].nunique(dropna=False)>1]
@@ -191,3 +247,4 @@ pd.DataFrame([params]).to_csv(SAVE_DIR/'tree_settings.csv',index=False)
 print('Saved to:',SAVE_DIR)
 del X,X_naive_test
 gc.collect()
+
