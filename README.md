@@ -3,6 +3,7 @@
 
 Deep Learning in Cybersecurity — Assignment 1  
 Astana IT University | CS-2428
+Students: Madina Abylkalykova, Gulnara Mukhametkarimova
 
 ## Project Overview
 
@@ -17,7 +18,7 @@ PyTorch Multilayer Perceptron (MLP) using the CIC-IDS2017 dataset.
 | Student | Responsibilities |
 |---|---|
 | Gulnara Mukhametkarimova | Tasks 1, 2 and 6 |
-| Madina | Tasks 3, 4 and 5 |
+| Madina Abylkalykova| Tasks 3, 4 and 5 |
 
 ## Repository Structure
 
