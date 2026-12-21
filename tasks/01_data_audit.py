@@ -38,6 +38,18 @@ archive=Path('data/MachineLearningCSV.zip')
 shutil.copyfile(dataset_path,archive)
 with archive.open('rb') as f:
     digest=hashlib.file_digest(f,'md5').hexdigest()
+    md5_path = dataset_path.with_name('MachineLearningCSV.md5')
+
+if md5_path.exists():
+    expected = re.search(
+        r'\b[0-9a-fA-F]{32}\b',
+        md5_path.read_text(errors='replace')
+    )
+    assert expected is not None
+    assert digest.lower() == expected.group(0).lower()
+    print('Official MD5 file matches archive')
+else:
+    print('Official MD5 file not found; hard-coded check is used')
 assert digest=='4f83860afbf29cac8163854095bf6cf7'
 print('MD5',digest)
 import sklearn,sys
