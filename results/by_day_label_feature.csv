@@ -1,0 +1,1483 @@
+feature,NaN,Inf,negative,constant,copy_of,day,label,rows,extra_copies,conflicting_rows,conflict_vectors
+Destination Port,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Flow Duration,0,0,47,False,,Friday,BENIGN,414322,19229,22,21
+Total Fwd Packets,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Total Backward Packets,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Total Length of Fwd Packets,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Total Length of Bwd Packets,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd Packet Length Max,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd Packet Length Min,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd Packet Length Mean,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd Packet Length Std,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd Packet Length Max,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd Packet Length Min,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd Packet Length Mean,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd Packet Length Std,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Flow Bytes/s,47,342,46,False,,Friday,BENIGN,414322,19229,22,21
+Flow Packets/s,0,389,47,False,,Friday,BENIGN,414322,19229,22,21
+Flow IAT Mean,0,0,47,False,,Friday,BENIGN,414322,19229,22,21
+Flow IAT Std,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Flow IAT Max,0,0,47,False,,Friday,BENIGN,414322,19229,22,21
+Flow IAT Min,0,0,490,False,,Friday,BENIGN,414322,19229,22,21
+Fwd IAT Total,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd IAT Mean,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd IAT Std,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd IAT Max,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd IAT Min,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd IAT Total,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd IAT Mean,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd IAT Std,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd IAT Max,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd IAT Min,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd PSH Flags,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd PSH Flags,0,0,0,True,,Friday,BENIGN,414322,19229,22,21
+Fwd URG Flags,0,0,0,True,Bwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+Bwd URG Flags,0,0,0,True,Bwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+Fwd Header Length,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd Header Length,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Fwd Packets/s,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Bwd Packets/s,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Min Packet Length,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Max Packet Length,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Packet Length Mean,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Packet Length Std,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Packet Length Variance,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+FIN Flag Count,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+RST Flag Count,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+PSH Flag Count,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+ACK Flag Count,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+URG Flag Count,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+CWE Flag Count,0,0,0,True,Bwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+ECE Flag Count,0,0,0,False,RST Flag Count,Friday,BENIGN,414322,19229,22,21
+Down/Up Ratio,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Average Packet Size,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Friday,BENIGN,414322,19229,22,21
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Friday,BENIGN,414322,19229,22,21
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Friday,BENIGN,414322,19229,22,21
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+Fwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+Bwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Friday,BENIGN,414322,19229,22,21
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Friday,BENIGN,414322,19229,22,21
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Friday,BENIGN,414322,19229,22,21
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Friday,BENIGN,414322,19229,22,21
+Subflow Bwd Bytes,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Init_Win_bytes_forward,0,0,188962,False,,Friday,BENIGN,414322,19229,22,21
+Init_Win_bytes_backward,0,0,237068,False,,Friday,BENIGN,414322,19229,22,21
+act_data_pkt_fwd,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+min_seg_size_forward,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Active Mean,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Active Std,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Active Max,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Active Min,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Idle Mean,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Idle Std,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Idle Max,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Idle Min,0,0,0,False,,Friday,BENIGN,414322,19229,22,21
+Destination Port,0,0,0,False,,Friday,Bot,1966,13,0,0
+Flow Duration,0,0,0,False,,Friday,Bot,1966,13,0,0
+Total Fwd Packets,0,0,0,False,,Friday,Bot,1966,13,0,0
+Total Backward Packets,0,0,0,False,,Friday,Bot,1966,13,0,0
+Total Length of Fwd Packets,0,0,0,False,,Friday,Bot,1966,13,0,0
+Total Length of Bwd Packets,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd Packet Length Max,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd Packet Length Min,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd Packet Length Mean,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd Packet Length Std,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd Packet Length Max,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd Packet Length Min,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd Packet Length Mean,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd Packet Length Std,0,0,0,False,,Friday,Bot,1966,13,0,0
+Flow Bytes/s,0,10,0,False,,Friday,Bot,1966,13,0,0
+Flow Packets/s,0,10,0,False,,Friday,Bot,1966,13,0,0
+Flow IAT Mean,0,0,0,False,,Friday,Bot,1966,13,0,0
+Flow IAT Std,0,0,0,False,,Friday,Bot,1966,13,0,0
+Flow IAT Max,0,0,0,False,,Friday,Bot,1966,13,0,0
+Flow IAT Min,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd IAT Total,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd IAT Mean,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd IAT Std,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd IAT Max,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd IAT Min,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd IAT Total,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd IAT Mean,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd IAT Std,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd IAT Max,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd IAT Min,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd PSH Flags,0,0,0,True,,Friday,Bot,1966,13,0,0
+Bwd PSH Flags,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Fwd URG Flags,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Bwd URG Flags,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Fwd Header Length,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd Header Length,0,0,0,False,,Friday,Bot,1966,13,0,0
+Fwd Packets/s,0,0,0,False,,Friday,Bot,1966,13,0,0
+Bwd Packets/s,0,0,0,False,,Friday,Bot,1966,13,0,0
+Min Packet Length,0,0,0,False,Fwd Packet Length Min,Friday,Bot,1966,13,0,0
+Max Packet Length,0,0,0,False,,Friday,Bot,1966,13,0,0
+Packet Length Mean,0,0,0,False,,Friday,Bot,1966,13,0,0
+Packet Length Std,0,0,0,False,,Friday,Bot,1966,13,0,0
+Packet Length Variance,0,0,0,False,,Friday,Bot,1966,13,0,0
+FIN Flag Count,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+SYN Flag Count,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+RST Flag Count,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+PSH Flag Count,0,0,0,False,,Friday,Bot,1966,13,0,0
+ACK Flag Count,0,0,0,False,,Friday,Bot,1966,13,0,0
+URG Flag Count,0,0,0,False,,Friday,Bot,1966,13,0,0
+CWE Flag Count,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+ECE Flag Count,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Down/Up Ratio,0,0,0,False,,Friday,Bot,1966,13,0,0
+Average Packet Size,0,0,0,False,,Friday,Bot,1966,13,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Friday,Bot,1966,13,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Friday,Bot,1966,13,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Friday,Bot,1966,13,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Fwd PSH Flags,Friday,Bot,1966,13,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Friday,Bot,1966,13,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Friday,Bot,1966,13,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Friday,Bot,1966,13,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Friday,Bot,1966,13,0,0
+Init_Win_bytes_forward,0,0,0,False,,Friday,Bot,1966,13,0,0
+Init_Win_bytes_backward,0,0,0,False,,Friday,Bot,1966,13,0,0
+act_data_pkt_fwd,0,0,0,False,,Friday,Bot,1966,13,0,0
+min_seg_size_forward,0,0,0,False,,Friday,Bot,1966,13,0,0
+Active Mean,0,0,0,False,,Friday,Bot,1966,13,0,0
+Active Std,0,0,0,False,,Friday,Bot,1966,13,0,0
+Active Max,0,0,0,False,,Friday,Bot,1966,13,0,0
+Active Min,0,0,0,False,,Friday,Bot,1966,13,0,0
+Idle Mean,0,0,0,False,,Friday,Bot,1966,13,0,0
+Idle Std,0,0,0,False,,Friday,Bot,1966,13,0,0
+Idle Max,0,0,0,False,Idle Mean,Friday,Bot,1966,13,0,0
+Idle Min,0,0,0,False,,Friday,Bot,1966,13,0,0
+Destination Port,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Flow Duration,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Total Fwd Packets,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Total Backward Packets,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Total Length of Fwd Packets,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Total Length of Bwd Packets,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd Packet Length Max,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd Packet Length Min,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd Packet Length Mean,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd Packet Length Std,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd Packet Length Max,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd Packet Length Min,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd Packet Length Mean,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd Packet Length Std,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Flow Bytes/s,0,2,0,False,,Friday,DDoS,128027,11,6,3
+Flow Packets/s,0,2,0,False,,Friday,DDoS,128027,11,6,3
+Flow IAT Mean,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Flow IAT Std,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Flow IAT Max,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Flow IAT Min,0,0,19,False,,Friday,DDoS,128027,11,6,3
+Fwd IAT Total,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd IAT Mean,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd IAT Std,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd IAT Max,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd IAT Min,0,0,6,False,,Friday,DDoS,128027,11,6,3
+Bwd IAT Total,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd IAT Mean,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd IAT Std,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd IAT Max,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd IAT Min,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd PSH Flags,0,0,0,True,,Friday,DDoS,128027,11,6,3
+Bwd PSH Flags,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Fwd URG Flags,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Bwd URG Flags,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Fwd Header Length,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd Header Length,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Fwd Packets/s,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Bwd Packets/s,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Min Packet Length,0,0,0,False,Fwd Packet Length Min,Friday,DDoS,128027,11,6,3
+Max Packet Length,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Packet Length Mean,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Packet Length Std,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Packet Length Variance,0,0,0,False,,Friday,DDoS,128027,11,6,3
+FIN Flag Count,0,0,0,False,,Friday,DDoS,128027,11,6,3
+SYN Flag Count,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+RST Flag Count,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+PSH Flag Count,0,0,0,False,,Friday,DDoS,128027,11,6,3
+ACK Flag Count,0,0,0,False,,Friday,DDoS,128027,11,6,3
+URG Flag Count,0,0,0,False,,Friday,DDoS,128027,11,6,3
+CWE Flag Count,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+ECE Flag Count,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Down/Up Ratio,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Average Packet Size,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Friday,DDoS,128027,11,6,3
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Friday,DDoS,128027,11,6,3
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Friday,DDoS,128027,11,6,3
+Fwd Avg Bytes/Bulk,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Fwd Avg Packets/Bulk,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Fwd Avg Bulk Rate,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Bwd Avg Bytes/Bulk,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Bwd Avg Packets/Bulk,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Bwd Avg Bulk Rate,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Friday,DDoS,128027,11,6,3
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Friday,DDoS,128027,11,6,3
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Friday,DDoS,128027,11,6,3
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Friday,DDoS,128027,11,6,3
+Init_Win_bytes_forward,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Init_Win_bytes_backward,0,0,46528,False,,Friday,DDoS,128027,11,6,3
+act_data_pkt_fwd,0,0,0,False,,Friday,DDoS,128027,11,6,3
+min_seg_size_forward,0,0,0,True,,Friday,DDoS,128027,11,6,3
+Active Mean,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Active Std,0,0,0,True,Fwd PSH Flags,Friday,DDoS,128027,11,6,3
+Active Max,0,0,0,False,Active Mean,Friday,DDoS,128027,11,6,3
+Active Min,0,0,0,False,Active Mean,Friday,DDoS,128027,11,6,3
+Idle Mean,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Idle Std,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Idle Max,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Idle Min,0,0,0,False,,Friday,DDoS,128027,11,6,3
+Destination Port,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Flow Duration,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Total Fwd Packets,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Total Backward Packets,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Total Length of Fwd Packets,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Total Length of Bwd Packets,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd Packet Length Max,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd Packet Length Min,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd Packet Length Mean,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd Packet Length Std,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd Packet Length Max,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd Packet Length Min,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd Packet Length Mean,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd Packet Length Std,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Flow Bytes/s,0,126,0,False,,Friday,PortScan,158930,68111,1053,564
+Flow Packets/s,0,126,0,False,,Friday,PortScan,158930,68111,1053,564
+Flow IAT Mean,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Flow IAT Std,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Flow IAT Max,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Flow IAT Min,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd IAT Total,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd IAT Mean,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd IAT Std,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd IAT Max,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd IAT Min,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd IAT Total,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd IAT Mean,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd IAT Std,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd IAT Max,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd IAT Min,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd PSH Flags,0,0,0,True,,Friday,PortScan,158930,68111,1053,564
+Bwd PSH Flags,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Fwd URG Flags,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Bwd URG Flags,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Fwd Header Length,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd Header Length,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Fwd Packets/s,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Bwd Packets/s,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Min Packet Length,0,0,0,False,Fwd Packet Length Min,Friday,PortScan,158930,68111,1053,564
+Max Packet Length,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Packet Length Mean,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Packet Length Std,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Packet Length Variance,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+FIN Flag Count,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+SYN Flag Count,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+RST Flag Count,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+PSH Flag Count,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+ACK Flag Count,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+URG Flag Count,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+CWE Flag Count,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+ECE Flag Count,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Down/Up Ratio,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Average Packet Size,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Friday,PortScan,158930,68111,1053,564
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Friday,PortScan,158930,68111,1053,564
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Friday,PortScan,158930,68111,1053,564
+Fwd Avg Bytes/Bulk,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Fwd Avg Packets/Bulk,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Fwd Avg Bulk Rate,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Bwd Avg Bytes/Bulk,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Bwd Avg Packets/Bulk,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Bwd Avg Bulk Rate,0,0,0,True,Fwd PSH Flags,Friday,PortScan,158930,68111,1053,564
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Friday,PortScan,158930,68111,1053,564
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Friday,PortScan,158930,68111,1053,564
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Friday,PortScan,158930,68111,1053,564
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Friday,PortScan,158930,68111,1053,564
+Init_Win_bytes_forward,0,0,7,False,,Friday,PortScan,158930,68111,1053,564
+Init_Win_bytes_backward,0,0,64,False,,Friday,PortScan,158930,68111,1053,564
+act_data_pkt_fwd,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+min_seg_size_forward,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Active Mean,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Active Std,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Active Max,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Active Min,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Idle Mean,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Idle Std,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Idle Max,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Idle Min,0,0,0,False,,Friday,PortScan,158930,68111,1053,564
+Destination Port,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Flow Duration,0,0,15,False,,Monday,BENIGN,529918,36991,33,32
+Total Fwd Packets,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Total Backward Packets,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Total Length of Fwd Packets,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Total Length of Bwd Packets,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Fwd Packet Length Max,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Fwd Packet Length Min,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Fwd Packet Length Mean,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Fwd Packet Length Std,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd Packet Length Max,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd Packet Length Min,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd Packet Length Mean,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd Packet Length Std,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Flow Bytes/s,64,373,9,False,,Monday,BENIGN,529918,36991,33,32
+Flow Packets/s,0,437,15,False,,Monday,BENIGN,529918,36991,33,32
+Flow IAT Mean,0,0,15,False,,Monday,BENIGN,529918,36991,33,32
+Flow IAT Std,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Flow IAT Max,0,0,15,False,,Monday,BENIGN,529918,36991,33,32
+Flow IAT Min,0,0,512,False,,Monday,BENIGN,529918,36991,33,32
+Fwd IAT Total,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Fwd IAT Mean,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Fwd IAT Std,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Fwd IAT Max,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Fwd IAT Min,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd IAT Total,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd IAT Mean,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd IAT Std,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd IAT Max,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd IAT Min,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Fwd PSH Flags,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd PSH Flags,0,0,0,True,,Monday,BENIGN,529918,36991,33,32
+Fwd URG Flags,0,0,0,True,Bwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+Bwd URG Flags,0,0,0,True,Bwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+Fwd Header Length,0,0,23,False,,Monday,BENIGN,529918,36991,33,32
+Bwd Header Length,0,0,17,False,,Monday,BENIGN,529918,36991,33,32
+Fwd Packets/s,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Bwd Packets/s,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Min Packet Length,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Max Packet Length,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Packet Length Mean,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Packet Length Std,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Packet Length Variance,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+FIN Flag Count,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+RST Flag Count,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+PSH Flag Count,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+ACK Flag Count,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+URG Flag Count,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+CWE Flag Count,0,0,0,True,Bwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+ECE Flag Count,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Down/Up Ratio,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Average Packet Size,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Monday,BENIGN,529918,36991,33,32
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Monday,BENIGN,529918,36991,33,32
+Fwd Header Length.1,0,0,23,False,Fwd Header Length,Monday,BENIGN,529918,36991,33,32
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+Fwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+Bwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Monday,BENIGN,529918,36991,33,32
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Monday,BENIGN,529918,36991,33,32
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Monday,BENIGN,529918,36991,33,32
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Monday,BENIGN,529918,36991,33,32
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Monday,BENIGN,529918,36991,33,32
+Init_Win_bytes_forward,0,0,224495,False,,Monday,BENIGN,529918,36991,33,32
+Init_Win_bytes_backward,0,0,299094,False,,Monday,BENIGN,529918,36991,33,32
+act_data_pkt_fwd,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+min_seg_size_forward,0,0,23,False,,Monday,BENIGN,529918,36991,33,32
+Active Mean,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Active Std,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Active Max,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Active Min,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Idle Mean,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Idle Std,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Idle Max,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Idle Min,0,0,0,False,,Monday,BENIGN,529918,36991,33,32
+Destination Port,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Flow Duration,0,0,15,False,,Thursday,BENIGN,456752,61750,629,615
+Total Fwd Packets,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Total Backward Packets,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Total Length of Fwd Packets,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Total Length of Bwd Packets,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd Packet Length Max,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd Packet Length Min,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd Packet Length Mean,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd Packet Length Std,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd Packet Length Max,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd Packet Length Min,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd Packet Length Mean,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd Packet Length Std,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Flow Bytes/s,38,304,14,False,,Thursday,BENIGN,456752,61750,629,615
+Flow Packets/s,0,342,15,False,,Thursday,BENIGN,456752,61750,629,615
+Flow IAT Mean,0,0,15,False,,Thursday,BENIGN,456752,61750,629,615
+Flow IAT Std,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Flow IAT Max,0,0,15,False,,Thursday,BENIGN,456752,61750,629,615
+Flow IAT Min,0,0,615,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd IAT Total,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd IAT Mean,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd IAT Std,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd IAT Max,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd IAT Min,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd IAT Total,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd IAT Mean,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd IAT Std,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd IAT Max,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd IAT Min,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd PSH Flags,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd PSH Flags,0,0,0,True,,Thursday,BENIGN,456752,61750,629,615
+Fwd URG Flags,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd URG Flags,0,0,0,True,Bwd PSH Flags,Thursday,BENIGN,456752,61750,629,615
+Fwd Header Length,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd Header Length,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Fwd Packets/s,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Bwd Packets/s,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Min Packet Length,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Max Packet Length,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Packet Length Mean,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Packet Length Std,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Packet Length Variance,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+FIN Flag Count,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Thursday,BENIGN,456752,61750,629,615
+RST Flag Count,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+PSH Flag Count,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+ACK Flag Count,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+URG Flag Count,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+CWE Flag Count,0,0,0,False,Fwd URG Flags,Thursday,BENIGN,456752,61750,629,615
+ECE Flag Count,0,0,0,False,RST Flag Count,Thursday,BENIGN,456752,61750,629,615
+Down/Up Ratio,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Average Packet Size,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Thursday,BENIGN,456752,61750,629,615
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Thursday,BENIGN,456752,61750,629,615
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Thursday,BENIGN,456752,61750,629,615
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Thursday,BENIGN,456752,61750,629,615
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Thursday,BENIGN,456752,61750,629,615
+Fwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Thursday,BENIGN,456752,61750,629,615
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Thursday,BENIGN,456752,61750,629,615
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Thursday,BENIGN,456752,61750,629,615
+Bwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Thursday,BENIGN,456752,61750,629,615
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Thursday,BENIGN,456752,61750,629,615
+Subflow Fwd Bytes,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Thursday,BENIGN,456752,61750,629,615
+Subflow Bwd Bytes,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Init_Win_bytes_forward,0,0,184344,False,,Thursday,BENIGN,456752,61750,629,615
+Init_Win_bytes_backward,0,0,266704,False,,Thursday,BENIGN,456752,61750,629,615
+act_data_pkt_fwd,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+min_seg_size_forward,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Active Mean,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Active Std,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Active Max,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Active Min,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Idle Mean,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Idle Std,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Idle Max,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Idle Min,0,0,0,False,,Thursday,BENIGN,456752,61750,629,615
+Destination Port,0,0,0,True,,Thursday,Infiltration,36,0,0,0
+Flow Duration,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Total Fwd Packets,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Total Backward Packets,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Total Length of Fwd Packets,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Total Length of Bwd Packets,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd Packet Length Max,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd Packet Length Min,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd Packet Length Mean,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd Packet Length Std,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd Packet Length Max,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd Packet Length Min,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd Packet Length Mean,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd Packet Length Std,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Flow Bytes/s,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Flow Packets/s,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Flow IAT Mean,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Flow IAT Std,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Flow IAT Max,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Flow IAT Min,0,0,1,False,,Thursday,Infiltration,36,0,0,0
+Fwd IAT Total,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd IAT Mean,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd IAT Std,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd IAT Max,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd IAT Min,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd IAT Total,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd IAT Mean,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd IAT Std,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd IAT Max,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd IAT Min,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd PSH Flags,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd PSH Flags,0,0,0,True,,Thursday,Infiltration,36,0,0,0
+Fwd URG Flags,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+Bwd URG Flags,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+Fwd Header Length,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd Header Length,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Fwd Packets/s,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Bwd Packets/s,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Min Packet Length,0,0,0,False,Fwd Packet Length Min,Thursday,Infiltration,36,0,0,0
+Max Packet Length,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Packet Length Mean,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Packet Length Std,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Packet Length Variance,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+FIN Flag Count,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Thursday,Infiltration,36,0,0,0
+RST Flag Count,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+PSH Flag Count,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+ACK Flag Count,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+URG Flag Count,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+CWE Flag Count,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+ECE Flag Count,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+Down/Up Ratio,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Average Packet Size,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Thursday,Infiltration,36,0,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Thursday,Infiltration,36,0,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Thursday,Infiltration,36,0,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Thursday,Infiltration,36,0,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Thursday,Infiltration,36,0,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Thursday,Infiltration,36,0,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Thursday,Infiltration,36,0,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Thursday,Infiltration,36,0,0,0
+Init_Win_bytes_forward,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Init_Win_bytes_backward,0,0,3,False,,Thursday,Infiltration,36,0,0,0
+act_data_pkt_fwd,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+min_seg_size_forward,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Active Mean,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Active Std,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Active Max,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Active Min,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Idle Mean,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Idle Std,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Idle Max,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Idle Min,0,0,0,False,,Thursday,Infiltration,36,0,0,0
+Destination Port,0,0,0,True,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Flow Duration,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Total Fwd Packets,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Total Backward Packets,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Total Length of Fwd Packets,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Total Length of Bwd Packets,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Packet Length Max,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Packet Length Min,0,0,0,True,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Packet Length Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Packet Length Std,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd Packet Length Max,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd Packet Length Min,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd Packet Length Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd Packet Length Std,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Flow Bytes/s,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Flow Packets/s,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Flow IAT Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Flow IAT Std,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Flow IAT Max,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Flow IAT Min,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd IAT Total,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd IAT Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd IAT Std,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd IAT Max,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd IAT Min,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd IAT Total,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd IAT Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd IAT Std,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd IAT Max,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd IAT Min,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd URG Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd URG Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Header Length,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd Header Length,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Packets/s,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd Packets/s,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Min Packet Length,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Max Packet Length,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Packet Length Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Packet Length Std,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Packet Length Variance,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+FIN Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+SYN Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+RST Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+PSH Flag Count,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+ACK Flag Count,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+URG Flag Count,0,0,0,False,ACK Flag Count,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+CWE Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+ECE Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Down/Up Ratio,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Average Packet Size,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Init_Win_bytes_forward,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Init_Win_bytes_backward,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+act_data_pkt_fwd,0,0,0,False,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+min_seg_size_forward,0,0,0,True,,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Active Mean,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Active Std,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Active Max,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Active Min,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Idle Mean,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Idle Std,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Idle Max,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Idle Min,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Brute Force,1507,37,0,0
+Destination Port,0,0,0,True,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Flow Duration,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Total Fwd Packets,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Total Backward Packets,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Total Length of Fwd Packets,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Total Length of Bwd Packets,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Packet Length Max,0,0,0,False,Total Length of Fwd Packets,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Packet Length Min,0,0,0,True,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Packet Length Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Packet Length Std,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd Packet Length Max,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd Packet Length Min,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd Packet Length Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd Packet Length Std,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Flow Bytes/s,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Flow Packets/s,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Flow IAT Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Flow IAT Std,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Flow IAT Max,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Flow IAT Min,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd IAT Total,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd IAT Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd IAT Std,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd IAT Max,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd IAT Min,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd IAT Total,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd IAT Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd IAT Std,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd IAT Max,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd IAT Min,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd URG Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd URG Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Header Length,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd Header Length,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Packets/s,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd Packets/s,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Min Packet Length,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Max Packet Length,0,0,0,False,Bwd Packet Length Max,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Packet Length Mean,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Packet Length Std,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Packet Length Variance,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+FIN Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+SYN Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+RST Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+PSH Flag Count,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+ACK Flag Count,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+URG Flag Count,0,0,0,False,ACK Flag Count,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+CWE Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+ECE Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Down/Up Ratio,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Average Packet Size,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Init_Win_bytes_forward,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Init_Win_bytes_backward,0,0,0,False,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+act_data_pkt_fwd,0,0,0,False,PSH Flag Count,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+min_seg_size_forward,0,0,0,True,,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Active Mean,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Active Std,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Active Max,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Active Min,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Idle Mean,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Idle Std,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Idle Max,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Idle Min,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ Sql Injection,21,0,0,0
+Destination Port,0,0,0,True,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Flow Duration,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Total Fwd Packets,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Total Backward Packets,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Total Length of Fwd Packets,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Total Length of Bwd Packets,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Packet Length Max,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Packet Length Min,0,0,0,True,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Packet Length Mean,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Packet Length Std,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd Packet Length Max,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd Packet Length Min,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd Packet Length Mean,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd Packet Length Std,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Flow Bytes/s,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Flow Packets/s,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Flow IAT Mean,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Flow IAT Std,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Flow IAT Max,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Flow IAT Min,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd IAT Total,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd IAT Mean,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd IAT Std,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd IAT Max,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd IAT Min,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd IAT Total,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd IAT Mean,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd IAT Std,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd IAT Max,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd IAT Min,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd URG Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd URG Flags,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Header Length,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd Header Length,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Packets/s,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd Packets/s,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Min Packet Length,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Max Packet Length,0,0,0,False,Bwd Packet Length Max,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Packet Length Mean,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Packet Length Std,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Packet Length Variance,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+FIN Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+SYN Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+RST Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+PSH Flag Count,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+ACK Flag Count,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+URG Flag Count,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+CWE Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+ECE Flag Count,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Down/Up Ratio,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Average Packet Size,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Init_Win_bytes_forward,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Init_Win_bytes_backward,0,0,17,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+act_data_pkt_fwd,0,0,0,False,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+min_seg_size_forward,0,0,0,True,,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Active Mean,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Active Std,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Active Max,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Active Min,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Idle Mean,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Idle Std,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Idle Max,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Idle Min,0,0,0,True,Fwd Packet Length Min,Thursday,Web Attack ï¿½ XSS,652,0,0,0
+Destination Port,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Flow Duration,0,0,17,False,,Tuesday,BENIGN,432074,34545,33,31
+Total Fwd Packets,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Total Backward Packets,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Total Length of Fwd Packets,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Total Length of Bwd Packets,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd Packet Length Max,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd Packet Length Min,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd Packet Length Mean,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd Packet Length Std,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd Packet Length Max,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd Packet Length Min,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd Packet Length Mean,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd Packet Length Std,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Flow Bytes/s,201,60,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Flow Packets/s,0,261,17,False,,Tuesday,BENIGN,432074,34545,33,31
+Flow IAT Mean,0,0,17,False,,Tuesday,BENIGN,432074,34545,33,31
+Flow IAT Std,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Flow IAT Max,0,0,17,False,,Tuesday,BENIGN,432074,34545,33,31
+Flow IAT Min,0,0,499,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd IAT Total,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd IAT Mean,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd IAT Std,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd IAT Max,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd IAT Min,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd IAT Total,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd IAT Mean,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd IAT Std,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd IAT Max,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd IAT Min,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd PSH Flags,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd PSH Flags,0,0,0,True,,Tuesday,BENIGN,432074,34545,33,31
+Fwd URG Flags,0,0,0,True,Bwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+Bwd URG Flags,0,0,0,True,Bwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+Fwd Header Length,0,0,11,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd Header Length,0,0,5,False,,Tuesday,BENIGN,432074,34545,33,31
+Fwd Packets/s,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Bwd Packets/s,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Min Packet Length,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Max Packet Length,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Packet Length Mean,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Packet Length Std,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Packet Length Variance,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+FIN Flag Count,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+RST Flag Count,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+PSH Flag Count,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+ACK Flag Count,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+URG Flag Count,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+CWE Flag Count,0,0,0,True,Bwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+ECE Flag Count,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Down/Up Ratio,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Average Packet Size,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Tuesday,BENIGN,432074,34545,33,31
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Tuesday,BENIGN,432074,34545,33,31
+Fwd Header Length.1,0,0,11,False,Fwd Header Length,Tuesday,BENIGN,432074,34545,33,31
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+Fwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+Bwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Tuesday,BENIGN,432074,34545,33,31
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Tuesday,BENIGN,432074,34545,33,31
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Tuesday,BENIGN,432074,34545,33,31
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Tuesday,BENIGN,432074,34545,33,31
+Subflow Bwd Bytes,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Init_Win_bytes_forward,0,0,200128,False,,Tuesday,BENIGN,432074,34545,33,31
+Init_Win_bytes_backward,0,0,255093,False,,Tuesday,BENIGN,432074,34545,33,31
+act_data_pkt_fwd,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+min_seg_size_forward,0,0,11,False,,Tuesday,BENIGN,432074,34545,33,31
+Active Mean,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Active Std,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Active Max,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Active Min,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Idle Mean,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Idle Std,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Idle Max,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Idle Min,0,0,0,False,,Tuesday,BENIGN,432074,34545,33,31
+Destination Port,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Flow Duration,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Total Fwd Packets,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Total Backward Packets,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Total Length of Fwd Packets,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Total Length of Bwd Packets,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Packet Length Max,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Packet Length Min,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Packet Length Mean,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Packet Length Std,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd Packet Length Max,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd Packet Length Min,0,0,0,True,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd Packet Length Mean,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd Packet Length Std,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Flow Bytes/s,0,3,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Flow Packets/s,0,3,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Flow IAT Mean,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Flow IAT Std,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Flow IAT Max,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Flow IAT Min,0,0,4,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd IAT Total,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd IAT Mean,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd IAT Std,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd IAT Max,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd IAT Min,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd IAT Total,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd IAT Mean,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd IAT Std,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd IAT Max,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd IAT Min,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd PSH Flags,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd PSH Flags,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd URG Flags,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd URG Flags,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Header Length,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd Header Length,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Packets/s,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd Packets/s,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Min Packet Length,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Max Packet Length,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Packet Length Mean,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Packet Length Std,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Packet Length Variance,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+FIN Flag Count,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Tuesday,FTP-Patator,7938,2005,0,0
+RST Flag Count,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+PSH Flag Count,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+ACK Flag Count,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+URG Flag Count,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+CWE Flag Count,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+ECE Flag Count,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Down/Up Ratio,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Average Packet Size,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Tuesday,FTP-Patator,7938,2005,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Tuesday,FTP-Patator,7938,2005,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Tuesday,FTP-Patator,7938,2005,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Tuesday,FTP-Patator,7938,2005,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Tuesday,FTP-Patator,7938,2005,0,0
+Init_Win_bytes_forward,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+Init_Win_bytes_backward,0,0,1494,False,,Tuesday,FTP-Patator,7938,2005,0,0
+act_data_pkt_fwd,0,0,0,False,,Tuesday,FTP-Patator,7938,2005,0,0
+min_seg_size_forward,0,0,0,True,,Tuesday,FTP-Patator,7938,2005,0,0
+Active Mean,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Active Std,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Active Max,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Active Min,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Idle Mean,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Idle Std,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Idle Max,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Idle Min,0,0,0,True,Bwd Packet Length Min,Tuesday,FTP-Patator,7938,2005,0,0
+Destination Port,0,0,0,True,,Tuesday,SSH-Patator,5897,2678,0,0
+Flow Duration,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Total Fwd Packets,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Total Backward Packets,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Total Length of Fwd Packets,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Total Length of Bwd Packets,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Packet Length Max,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Packet Length Min,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Packet Length Mean,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Packet Length Std,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd Packet Length Max,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd Packet Length Min,0,0,0,True,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd Packet Length Mean,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd Packet Length Std,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Flow Bytes/s,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Flow Packets/s,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Flow IAT Mean,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Flow IAT Std,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Flow IAT Max,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Flow IAT Min,0,0,2,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd IAT Total,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd IAT Mean,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd IAT Std,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd IAT Max,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd IAT Min,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd IAT Total,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd IAT Mean,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd IAT Std,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd IAT Max,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd IAT Min,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd PSH Flags,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd PSH Flags,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd URG Flags,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd URG Flags,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Header Length,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd Header Length,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Packets/s,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd Packets/s,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Min Packet Length,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Max Packet Length,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Packet Length Mean,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Packet Length Std,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Packet Length Variance,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+FIN Flag Count,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Tuesday,SSH-Patator,5897,2678,0,0
+RST Flag Count,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+PSH Flag Count,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+ACK Flag Count,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+URG Flag Count,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+CWE Flag Count,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+ECE Flag Count,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Down/Up Ratio,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Average Packet Size,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Tuesday,SSH-Patator,5897,2678,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Tuesday,SSH-Patator,5897,2678,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Tuesday,SSH-Patator,5897,2678,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Tuesday,SSH-Patator,5897,2678,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Tuesday,SSH-Patator,5897,2678,0,0
+Init_Win_bytes_forward,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Init_Win_bytes_backward,0,0,12,False,,Tuesday,SSH-Patator,5897,2678,0,0
+act_data_pkt_fwd,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+min_seg_size_forward,0,0,0,False,,Tuesday,SSH-Patator,5897,2678,0,0
+Active Mean,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Active Std,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Active Max,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Active Min,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Idle Mean,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Idle Std,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Idle Max,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Idle Min,0,0,0,True,Bwd Packet Length Min,Tuesday,SSH-Patator,5897,2678,0,0
+Destination Port,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Flow Duration,0,0,21,False,,Wednesday,BENIGN,440031,46902,49,48
+Total Fwd Packets,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Total Backward Packets,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Total Length of Fwd Packets,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Total Length of Bwd Packets,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd Packet Length Max,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd Packet Length Min,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd Packet Length Mean,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd Packet Length Std,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd Packet Length Max,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd Packet Length Min,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd Packet Length Mean,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd Packet Length Std,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Flow Bytes/s,59,289,16,False,,Wednesday,BENIGN,440031,46902,49,48
+Flow Packets/s,0,348,21,False,,Wednesday,BENIGN,440031,46902,49,48
+Flow IAT Mean,0,0,21,False,,Wednesday,BENIGN,440031,46902,49,48
+Flow IAT Std,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Flow IAT Max,0,0,21,False,,Wednesday,BENIGN,440031,46902,49,48
+Flow IAT Min,0,0,581,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd IAT Total,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd IAT Mean,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd IAT Std,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd IAT Max,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd IAT Min,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd IAT Total,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd IAT Mean,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd IAT Std,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd IAT Max,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd IAT Min,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd PSH Flags,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd PSH Flags,0,0,0,True,,Wednesday,BENIGN,440031,46902,49,48
+Fwd URG Flags,0,0,0,True,Bwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+Bwd URG Flags,0,0,0,True,Bwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+Fwd Header Length,0,0,1,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd Header Length,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Fwd Packets/s,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Bwd Packets/s,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Min Packet Length,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Max Packet Length,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Packet Length Mean,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Packet Length Std,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Packet Length Variance,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+FIN Flag Count,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+RST Flag Count,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+PSH Flag Count,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+ACK Flag Count,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+URG Flag Count,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+CWE Flag Count,0,0,0,True,Bwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+ECE Flag Count,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Down/Up Ratio,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Average Packet Size,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Wednesday,BENIGN,440031,46902,49,48
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Wednesday,BENIGN,440031,46902,49,48
+Fwd Header Length.1,0,0,1,False,Fwd Header Length,Wednesday,BENIGN,440031,46902,49,48
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+Fwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+Bwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Wednesday,BENIGN,440031,46902,49,48
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Wednesday,BENIGN,440031,46902,49,48
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Wednesday,BENIGN,440031,46902,49,48
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Wednesday,BENIGN,440031,46902,49,48
+Subflow Bwd Bytes,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Init_Win_bytes_forward,0,0,203253,False,,Wednesday,BENIGN,440031,46902,49,48
+Init_Win_bytes_backward,0,0,261022,False,,Wednesday,BENIGN,440031,46902,49,48
+act_data_pkt_fwd,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+min_seg_size_forward,0,0,1,False,,Wednesday,BENIGN,440031,46902,49,48
+Active Mean,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Active Std,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Active Max,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Active Min,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Idle Mean,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Idle Std,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Idle Max,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Idle Min,0,0,0,False,,Wednesday,BENIGN,440031,46902,49,48
+Destination Port,0,0,0,True,,Wednesday,DoS GoldenEye,10293,11,0,0
+Flow Duration,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Total Fwd Packets,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Total Backward Packets,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Total Length of Fwd Packets,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Total Length of Bwd Packets,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Packet Length Max,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Packet Length Min,0,0,0,True,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Packet Length Mean,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Packet Length Std,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd Packet Length Max,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd Packet Length Min,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd Packet Length Mean,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd Packet Length Std,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Flow Bytes/s,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Flow Packets/s,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Flow IAT Mean,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Flow IAT Std,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Flow IAT Max,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Flow IAT Min,0,0,5,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd IAT Total,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd IAT Mean,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd IAT Std,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd IAT Max,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd IAT Min,0,0,3,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd IAT Total,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd IAT Mean,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd IAT Std,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd IAT Max,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd IAT Min,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd URG Flags,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd URG Flags,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Header Length,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd Header Length,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Packets/s,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd Packets/s,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Min Packet Length,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Max Packet Length,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Packet Length Mean,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Packet Length Std,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Packet Length Variance,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+FIN Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+SYN Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+RST Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+PSH Flag Count,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+ACK Flag Count,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+URG Flag Count,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+CWE Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+ECE Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Down/Up Ratio,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Average Packet Size,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Wednesday,DoS GoldenEye,10293,11,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Wednesday,DoS GoldenEye,10293,11,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Wednesday,DoS GoldenEye,10293,11,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Wednesday,DoS GoldenEye,10293,11,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Wednesday,DoS GoldenEye,10293,11,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Wednesday,DoS GoldenEye,10293,11,0,0
+Init_Win_bytes_forward,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Init_Win_bytes_backward,0,0,2579,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+act_data_pkt_fwd,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+min_seg_size_forward,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Active Mean,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Active Std,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Active Max,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Active Min,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Idle Mean,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Idle Std,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Idle Max,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Idle Min,0,0,0,False,,Wednesday,DoS GoldenEye,10293,11,0,0
+Destination Port,0,0,0,True,,Wednesday,DoS Hulk,231073,58224,5317,150
+Flow Duration,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Total Fwd Packets,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Total Backward Packets,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Total Length of Fwd Packets,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Total Length of Bwd Packets,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Packet Length Max,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Packet Length Min,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Packet Length Mean,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Packet Length Std,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd Packet Length Max,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd Packet Length Min,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd Packet Length Mean,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd Packet Length Std,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Flow Bytes/s,949,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Flow Packets/s,0,949,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Flow IAT Mean,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Flow IAT Std,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Flow IAT Max,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Flow IAT Min,0,0,159,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd IAT Total,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd IAT Mean,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd IAT Std,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd IAT Max,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd IAT Min,0,0,8,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd IAT Total,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd IAT Mean,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd IAT Std,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd IAT Max,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd IAT Min,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd PSH Flags,0,0,0,True,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd PSH Flags,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd URG Flags,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd URG Flags,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Header Length,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd Header Length,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Packets/s,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd Packets/s,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Min Packet Length,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Max Packet Length,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Packet Length Mean,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Packet Length Std,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Packet Length Variance,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+FIN Flag Count,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+SYN Flag Count,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+RST Flag Count,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+PSH Flag Count,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+ACK Flag Count,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+URG Flag Count,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+CWE Flag Count,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+ECE Flag Count,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Down/Up Ratio,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Average Packet Size,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Wednesday,DoS Hulk,231073,58224,5317,150
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Avg Bytes/Bulk,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Avg Packets/Bulk,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Fwd Avg Bulk Rate,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd Avg Bytes/Bulk,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd Avg Packets/Bulk,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Bwd Avg Bulk Rate,0,0,0,True,Fwd PSH Flags,Wednesday,DoS Hulk,231073,58224,5317,150
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Wednesday,DoS Hulk,231073,58224,5317,150
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Wednesday,DoS Hulk,231073,58224,5317,150
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Wednesday,DoS Hulk,231073,58224,5317,150
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Wednesday,DoS Hulk,231073,58224,5317,150
+Init_Win_bytes_forward,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Init_Win_bytes_backward,0,0,67060,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+act_data_pkt_fwd,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+min_seg_size_forward,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Active Mean,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Active Std,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Active Max,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Active Min,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Idle Mean,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Idle Std,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Idle Max,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Idle Min,0,0,0,False,,Wednesday,DoS Hulk,231073,58224,5317,150
+Destination Port,0,0,0,True,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Flow Duration,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Total Fwd Packets,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Total Backward Packets,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Total Length of Fwd Packets,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Total Length of Bwd Packets,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Packet Length Max,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Packet Length Min,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Packet Length Mean,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Packet Length Std,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd Packet Length Max,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd Packet Length Min,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd Packet Length Mean,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd Packet Length Std,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Flow Bytes/s,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Flow Packets/s,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Flow IAT Mean,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Flow IAT Std,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Flow IAT Max,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Flow IAT Min,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd IAT Total,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd IAT Mean,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd IAT Std,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd IAT Max,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd IAT Min,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd IAT Total,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd IAT Mean,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd IAT Std,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd IAT Max,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd IAT Min,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd PSH Flags,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd PSH Flags,0,0,0,True,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd URG Flags,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd URG Flags,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Header Length,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd Header Length,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Packets/s,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd Packets/s,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Min Packet Length,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Max Packet Length,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Packet Length Mean,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Packet Length Std,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Packet Length Variance,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+FIN Flag Count,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+RST Flag Count,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+PSH Flag Count,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+ACK Flag Count,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+URG Flag Count,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+CWE Flag Count,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+ECE Flag Count,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+Down/Up Ratio,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Average Packet Size,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Wednesday,DoS Slowhttptest,5499,271,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Wednesday,DoS Slowhttptest,5499,271,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Wednesday,DoS Slowhttptest,5499,271,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Wednesday,DoS Slowhttptest,5499,271,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Wednesday,DoS Slowhttptest,5499,271,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Wednesday,DoS Slowhttptest,5499,271,0,0
+Init_Win_bytes_forward,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Init_Win_bytes_backward,0,0,3172,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+act_data_pkt_fwd,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+min_seg_size_forward,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Active Mean,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Active Std,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Active Max,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Active Min,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Idle Mean,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Idle Std,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Idle Max,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Idle Min,0,0,0,False,,Wednesday,DoS Slowhttptest,5499,271,0,0
+Destination Port,0,0,0,True,,Wednesday,DoS slowloris,5796,422,2,2
+Flow Duration,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Total Fwd Packets,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Total Backward Packets,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Total Length of Fwd Packets,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Total Length of Bwd Packets,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Packet Length Max,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Packet Length Min,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Packet Length Mean,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Packet Length Std,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd Packet Length Max,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd Packet Length Min,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd Packet Length Mean,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd Packet Length Std,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Flow Bytes/s,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Flow Packets/s,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Flow IAT Mean,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Flow IAT Std,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Flow IAT Max,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Flow IAT Min,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd IAT Total,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd IAT Mean,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd IAT Std,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd IAT Max,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd IAT Min,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd IAT Total,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd IAT Mean,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd IAT Std,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd IAT Max,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd IAT Min,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd PSH Flags,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd PSH Flags,0,0,0,True,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd URG Flags,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+Bwd URG Flags,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Header Length,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd Header Length,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Packets/s,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Bwd Packets/s,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Min Packet Length,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Max Packet Length,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Packet Length Mean,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Packet Length Std,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Packet Length Variance,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+FIN Flag Count,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+SYN Flag Count,0,0,0,False,Fwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+RST Flag Count,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+PSH Flag Count,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+ACK Flag Count,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+URG Flag Count,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+CWE Flag Count,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+ECE Flag Count,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+Down/Up Ratio,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Average Packet Size,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Wednesday,DoS slowloris,5796,422,2,2
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+Fwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+Bwd Avg Bytes/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+Bwd Avg Packets/Bulk,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+Bwd Avg Bulk Rate,0,0,0,True,Bwd PSH Flags,Wednesday,DoS slowloris,5796,422,2,2
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Wednesday,DoS slowloris,5796,422,2,2
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Wednesday,DoS slowloris,5796,422,2,2
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Wednesday,DoS slowloris,5796,422,2,2
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Wednesday,DoS slowloris,5796,422,2,2
+Init_Win_bytes_forward,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Init_Win_bytes_backward,0,0,1642,False,,Wednesday,DoS slowloris,5796,422,2,2
+act_data_pkt_fwd,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+min_seg_size_forward,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Active Mean,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Active Std,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Active Max,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Active Min,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Idle Mean,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Idle Std,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Idle Max,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Idle Min,0,0,0,False,,Wednesday,DoS slowloris,5796,422,2,2
+Destination Port,0,0,0,True,,Wednesday,Heartbleed,11,0,0,0
+Flow Duration,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Total Fwd Packets,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Total Backward Packets,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Total Length of Fwd Packets,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Total Length of Bwd Packets,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd Packet Length Max,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd Packet Length Min,0,0,0,True,,Wednesday,Heartbleed,11,0,0,0
+Fwd Packet Length Mean,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd Packet Length Std,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Bwd Packet Length Max,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Bwd Packet Length Min,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Bwd Packet Length Mean,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Bwd Packet Length Std,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Flow Bytes/s,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Flow Packets/s,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Flow IAT Mean,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Flow IAT Std,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Flow IAT Max,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Flow IAT Min,0,0,4,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd IAT Total,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd IAT Mean,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd IAT Std,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd IAT Max,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd IAT Min,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Bwd IAT Total,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Bwd IAT Mean,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Bwd IAT Std,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Bwd IAT Max,0,0,0,False,Flow IAT Max,Wednesday,Heartbleed,11,0,0,0
+Bwd IAT Min,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Bwd PSH Flags,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Fwd URG Flags,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Bwd URG Flags,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Fwd Header Length,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Bwd Header Length,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Fwd Packets/s,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Bwd Packets/s,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Min Packet Length,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Max Packet Length,0,0,0,False,Bwd Packet Length Max,Wednesday,Heartbleed,11,0,0,0
+Packet Length Mean,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Packet Length Std,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Packet Length Variance,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+FIN Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+SYN Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+RST Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+PSH Flag Count,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+ACK Flag Count,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+URG Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+CWE Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+ECE Flag Count,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Down/Up Ratio,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Average Packet Size,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Avg Fwd Segment Size,0,0,0,False,Fwd Packet Length Mean,Wednesday,Heartbleed,11,0,0,0
+Avg Bwd Segment Size,0,0,0,False,Bwd Packet Length Mean,Wednesday,Heartbleed,11,0,0,0
+Fwd Header Length.1,0,0,0,False,Fwd Header Length,Wednesday,Heartbleed,11,0,0,0
+Fwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Fwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Fwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Bwd Avg Bytes/Bulk,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Bwd Avg Packets/Bulk,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Bwd Avg Bulk Rate,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Subflow Fwd Packets,0,0,0,False,Total Fwd Packets,Wednesday,Heartbleed,11,0,0,0
+Subflow Fwd Bytes,0,0,0,False,Total Length of Fwd Packets,Wednesday,Heartbleed,11,0,0,0
+Subflow Bwd Packets,0,0,0,False,Total Backward Packets,Wednesday,Heartbleed,11,0,0,0
+Subflow Bwd Bytes,0,0,0,False,Total Length of Bwd Packets,Wednesday,Heartbleed,11,0,0,0
+Init_Win_bytes_forward,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Init_Win_bytes_backward,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+act_data_pkt_fwd,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+min_seg_size_forward,0,0,0,True,,Wednesday,Heartbleed,11,0,0,0
+Active Mean,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Active Std,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Active Max,0,0,0,False,Active Mean,Wednesday,Heartbleed,11,0,0,0
+Active Min,0,0,0,False,Active Mean,Wednesday,Heartbleed,11,0,0,0
+Idle Mean,0,0,0,False,,Wednesday,Heartbleed,11,0,0,0
+Idle Std,0,0,0,True,Fwd Packet Length Min,Wednesday,Heartbleed,11,0,0,0
+Idle Max,0,0,0,False,Idle Mean,Wednesday,Heartbleed,11,0,0,0
+Idle Min,0,0,0,False,Idle Mean,Wednesday,Heartbleed,11,0,0,0

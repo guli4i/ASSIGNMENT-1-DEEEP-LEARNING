@@ -1,0 +1,11 @@
+Finding,Count,Decision
+Rows,2830743,Use all eight sessions
+Features,78,Exclude metadata
+Extra copies,331200,Deduplicate before splitting
+Conflicting vectors,719,Exclude ambiguous groups
+NaN,1358,Train median
+Infinity,4376,Mark missing
+Negative entries,2446321,Mark invalid measurements missing
+Constant columns,8,Fit variance filter on train
+Repeated columns,14,Keep first occurrence
+Broken label names,3,Normalize Web Attack separators
