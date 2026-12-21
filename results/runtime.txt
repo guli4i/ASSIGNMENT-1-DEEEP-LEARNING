@@ -1,0 +1,2 @@
+Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | sklearn 1.6.1 | x86_64
+CPU; native thread pools limited to 4. Compare timing cautiously, especially across different runtimes.
