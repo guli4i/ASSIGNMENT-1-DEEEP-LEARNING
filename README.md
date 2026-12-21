@@ -1,20 +1,126 @@
-# CIC-IDS2017 · Binary intrusion detection
 
-The six numbered Python files are source exports of sequential Colab cells. They share variables and local files. Run the complete notebook `DLC_A1_Tasks_1_6_Colab.ipynb` in a fresh Google Colab session. Do not run each export in a separate process.
+# Leakage-Free Intrusion Detection on CIC-IDS2017
 
-## Reproduce
+Deep Learning in Cybersecurity — Assignment 1  
+Astana IT University | CS-2428
 
-1. Put the original eight-session archive at `MyDrive/DLC_Assignment_1/MachineLearningCSV.zip`. The notebook checks MD5 `4f83860afbf29cac8163854095bf6cf7`. Do not commit the dataset.
-2. Open the notebook in Colab. Connect to a fresh runtime, mount Drive and run cells in order. Use the recorded package versions from the final run.
-3. Tasks 1–2 audit the data and create stratified 70/15/15 splits. Confirm zero overlap for all three pairs before and after preprocessing. The manifest records zero-based source indices in sorted CSV filename order.
-4. Tasks 3–4 tune baselines and train the MLP. Task 5 freezes thresholds on validation and scores clean test once. Task 6 reuses the clean tree scores and fits the naive comparison. Avoid rerunning Task 5.
-5. Save the executed notebook with all outputs. Tables and the split manifest are backed up under `MyDrive/DLC_Assignment_1/Results_<timestamp>/`. Raw data, arrays, model checkpoints and per-flow examples must stay out of Git.
+## Project Overview
 
-## Run record
+This project investigates binary network intrusion detection
+and the impact of data leakage on model evaluation.
 
-- NumPy and scikit-learn seed 42. PyTorch seeds 42, 123 and 2026.
-- Hardware and available memory: [record actual Colab CPU/GPU and RAM]
-- Expected runtime: [record measured elapsed time]
-- Environment: [include pinned versions from the actual run]
-- Team repository: https://github.com/guli4i/ASSIGNMENT-1-DEEEP-LEARNING
-- Individual contributions and permitted AI assistance: see report Appendix B.
+We compare Logistic Regression, Gradient Boosting and a
+PyTorch Multilayer Perceptron (MLP) using the CIC-IDS2017 dataset.
+
+## Team Contributions
+
+| Student | Responsibilities |
+|---|---|
+| Gulnara Mukhametkarimova | Tasks 1, 2 and 6 |
+| Madina | Tasks 3, 4 and 5 |
+
+## Repository Structure
+
+| File | Description |
+|---|---|
+| `01 task_data_audit.py` | Dataset audit and quality analysis |
+| `02 task_clean_splits.py` | Cleaning, preprocessing and leakage-free splitting |
+| `03_baseline_models.py` | Logistic Regression and Gradient Boosting |
+| `04_mlp_model.py` | PyTorch MLP training and validation |
+| `05_evaluation.py` | Model comparison and error analysis |
+| `06_leakage.py` | Naive pipeline and leakage experiment |
+
+## Dataset
+
+- Dataset: CIC-IDS2017
+- Original samples: 2,830,743
+- Original numerical features: 78
+- Cleaned samples: 2,498,105
+- Preprocessed features: 75
+- Classification: BENIGN (0), ATTACK (1)
+
+Source: https://www.unb.ca/cic/datasets/ids-2017.html
+
+Download `MachineLearningCSV.zip` from the official source.
+
+MD5 checksum:
+`4f83860afbf29cac8163854095bf6cf7`
+
+The original dataset is not included in this repository.
+
+## Data Splitting
+
+| Split | Samples | Proportion |
+|---|---:|---:|
+| Training | 1,748,673 | 70% |
+| Validation | 374,716 | 15% |
+| Test | 374,716 | 15% |
+
+Feature-hash overlap between all clean partitions: 0.
+
+## Clean Test Results
+
+| Model | PR-AUC | F1 | Precision | Recall | FPR |
+|---|---:|---:|---:|---:|---:|
+| Logistic Regression | 0.961252 | 0.888346 | 0.828142 | 0.957990 | 0.040772 |
+| Gradient Boosting | 0.999328 | 0.997404 | 0.997819 | 0.996989 | 0.000447 |
+| MLP | 0.996220 | 0.965392 | 0.959552 | 0.971304 | 0.008397 |
+
+Gradient Boosting achieved the highest validation PR-AUC
+and the strongest overall clean test performance.
+
+## Leakage Experiment
+
+| Metric | Clean | Naive |
+|---|---:|---:|
+| PR-AUC | 0.999328 | 0.999341 |
+| F1 | 0.997404 | 0.996990 |
+| FPR | 0.000447 | 0.000895 |
+| Exact test copies in training | 0 | 59,077 |
+
+The naive pipeline contained 13.913% exact duplicate
+exposure. Its PR-AUC increased slightly, while its
+false-positive rate nearly doubled.
+
+## Environment
+
+- Google Colab CPU runtime
+- Python 3.13.18
+- pandas 2.2.3
+- NumPy 2.4.6
+- scikit-learn 1.6.1
+- PyTorch 2.14.1+cpu
+- Random seed: 42
+- MLP seeds: 42, 123, 2026
+
+The three MLP training runs took approximately 30 minutes
+in total. Total notebook runtime depends on available
+hardware and preprocessing time.
+
+## Reproducibility
+
+1. Download and verify the original dataset.
+2. Place the ZIP archive in Google Drive:
+
+   `MyDrive/DLC_Assignment_1/MachineLearningCSV.zip`
+
+3. Open the final executed notebook in Google Colab.
+4. Run Tasks 1–5 sequentially in the same runtime.
+5. Set the Task 6 results path to the saved clean results
+   directory, or use the original executed reference notebook
+   with the corrected notebook's fallback.
+6. Save the generated results and split manifest.
+
+The Python files are sequential Colab source exports
+and are not independent standalone scripts.
+
+## Conclusion
+
+Removing duplicates before splitting and fitting
+preprocessing exclusively on training data are essential
+for reliable intrusion detection evaluation.
+
+## Academic Disclosure
+
+AI-assisted development and debugging are documented
+in the accompanying report, Appendix B.
