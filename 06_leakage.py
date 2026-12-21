@@ -1,82 +1,193 @@
-# Colab source export | Task 6 of 6
+# Task 6 
+from google.colab import drive
+from pathlib import Path
+import hashlib, zipfile, gc, time, sys, platform, shutil
+import numpy as np
+import pandas as pd
+import sklearn
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.metrics import (average_precision_score, precision_recall_curve,
+    precision_score, recall_score, f1_score, roc_auc_score, confusion_matrix)
+from threadpoolctl import threadpool_limits
+from IPython.display import display
 
-# %%
-from sklearn.base import clone
-from time import perf_counter
-baseline = comparison.loc['Gradient boosting'].copy()
-naive_model = clone(tree_model)
-assert naive_model.max_leaf_nodes == best_leaves
-print('Selected leaves:', best_leaves, 'Clean threshold:', baseline['Threshold'])
-print('Clean test rows:', len(yte))
-backup()
-# Release memory before loading the raw data again.
-del Xtr32, Xv32, train_ds, val_ds, val_loader, Xtr, Xv, Xte
+if not Path('/content/drive/MyDrive').is_dir():
+    drive.mount('/content/drive')
+ROOT = Path('/content/drive/MyDrive/DLC_Assignment_1')
+RESULTS_DIR = ROOT / 'Results_20261220_154244'
+DATASET = ROOT / 'MachineLearningCSV.zip'
+if not DATASET.is_file():
+    matches = list(Path('/content/drive/MyDrive').rglob('MachineLearningCSV*.zip'))
+    assert len(matches) == 1, 'Set DATASET to the verified original ZIP.'
+    DATASET = matches[0]
+required = ['model_comparison.csv','tree_search.csv','columns.csv',
+            'split_counts.csv','versions.txt']
+missing = [n for n in required if not (RESULTS_DIR/'results'/n).is_file()]
+assert not missing, f'Copy the original Task 5 results folder first. Missing: {missing}'
+assert (RESULTS_DIR/'splits/manifest.csv.gz').is_file(), 'Missing split manifest.'
+SAVE_DIR = RESULTS_DIR / 'task6'
+SAVE_DIR.mkdir(exist_ok=True)
+SEED = 42
+np.random.seed(SEED)
+# Release large arrays left in memory by Tasks 1–5 if using the same session.
+for n in ['X_train_mlp','X_val_mlp','y_train_mlp','y_val_mlp','train_dataset',
+          'val_dataset','val_loader','X_train','X_val','X_test','X_sample',
+          'y_sample','analysis_data','test_metadata','attack_data','raw_data',
+          'error_features','selected_errors','false_positives','false_negatives']:
+    globals().pop(n, None)
 gc.collect()
+print('Clean run:', RESULTS_DIR)
+print('Clean runtime:', (RESULTS_DIR/'results/versions.txt').read_text().strip())
+new_runtime = f'Python {sys.version.split()[0]} | pandas {pd.__version__} | numpy {np.__version__} | sklearn {sklearn.__version__} | {platform.machine()}'
+print('Naive runtime:', new_runtime)
+if f'sklearn {sklearn.__version__}' not in (RESULTS_DIR/'results/versions.txt').read_text():
+    print('Warning: scikit-learn differs from the clean run; report the difference.')
+print('CPU model; native thread pools limited to 4 for naive fit.')
+(SAVE_DIR/'runtime.txt').write_text(new_runtime+'\nCPU; native thread pools limited to 4. Compare timing cautiously, especially across different runtimes.')
+
 
 # %%
-raw=pd.read_pickle('data/raw.pkl')
-tr,hold=train_test_split(np.arange(len(raw)),test_size=.30,random_state=SEED)
-va,te=train_test_split(hold,test_size=.50,random_state=SEED)
-y=raw.Label.ne('BENIGN').to_numpy(dtype='int8')
-cols=pd.read_csv('results/columns.csv').query('copy_of.isna()',engine='python').feature.tolist()
-print('Raw rows:',len(raw),'| naive sizes:',len(tr),len(va),len(te))
+clean_table = pd.read_csv(RESULTS_DIR/'results/model_comparison.csv',index_col='Model')
+clean_scores = clean_table.loc['Gradient Boosting'].copy()
+tree_search = pd.read_csv(RESULTS_DIR/'results/tree_search.csv')
+chosen_leaves = int(tree_search.loc[tree_search['Validation PR-AUC'].idxmax(),'Max leaf nodes'])
+params = dict(max_leaf_nodes=chosen_leaves, max_iter=40, learning_rate=0.15,
+              early_stopping=False, random_state=SEED)
+assert chosen_leaves in (15,31), 'Unexpected configuration in the saved search table.'
+assert np.isfinite(clean_scores.to_numpy(dtype=float)).all()
+assert 0<=clean_scores['Threshold']<=1
+counts = pd.read_csv(RESULTS_DIR/'results/split_counts.csv',index_col=0)
+clean_test_rows = int(counts.loc['Total','test'])
+assert clean_test_rows == 374716
+manifest_check = pd.read_csv(RESULTS_DIR/'splits/manifest.csv.gz')
+assert manifest_check.source_row.is_unique
+assert manifest_check.split.value_counts().to_dict() == {
+    'train':1748673,'validation':374716,'test':374716}
+del manifest_check
+print('Clean tree settings:', params)
+print('Clean scores imported from Task 5 without retesting:')
+display(clean_scores.to_frame('Clean'))
+
 
 # %%
-def copies(frame):
-    h=pd.util.hash_pandas_object(frame,index=False)
-    return h.iloc[te].isin(h.iloc[tr]).sum()
-features_only=copies(raw.iloc[:,:78])
-exact=copies(raw.iloc[:,:79])
-print('Matching features:',features_only)
-print('Matching features + label:',exact,'of',len(te),'=',format(exact/len(te),'.3%'))
+# Verify the same archive as Tasks 1–2.
+local_zip = Path('/content/MachineLearningCSV_task6.zip')
+shutil.copyfile(DATASET, local_zip)
+with local_zip.open('rb') as f:
+    digest = hashlib.file_digest(f, 'md5').hexdigest()
+assert digest == '4f83860afbf29cac8163854095bf6cf7'
+
+# Same parse order and dtypes as Task 1.
+frames = []
+with zipfile.ZipFile(local_zip) as z:
+    files = sorted(n for n in z.namelist() if n.endswith('.csv'))
+    assert len(files) == 8
+    for name in files:
+        with z.open(name) as stream:
+            part = pd.read_csv(stream, encoding='cp1252',
+                dtype={' Label':'category', **{i:'float32' for i in range(78)}})
+        part.columns = part.columns.str.strip()
+        assert part.shape[1] == 79 and part.columns[-1] == 'Label'
+        frames.append(part)
+raw = pd.concat(frames,ignore_index=True)
+raw['Label'] = raw['Label'].astype('category')
+del frames, part
+gc.collect()
+assert len(raw) == 2830743 and raw.Label.notna().all()
+y = raw.Label.ne('BENIGN').to_numpy(dtype='int8')
+tr,hold = train_test_split(np.arange(len(raw)),test_size=.30,random_state=SEED)
+va,te = train_test_split(hold,test_size=.50,random_state=SEED)
+print('MD5:', digest)
+print('Raw rows:',len(raw),'| naive train/validation/test:',len(tr),len(va),len(te))
+
 
 # %%
-# Deliberately wrong: the scaler sees every row and no duplicates are removed.
-# Fit one column at a time to limit memory. The same median, missing
-# indicators, zero-variance rule and standardization apply to each column.
+def count_matching_rows(frame):
+    hashes = pd.util.hash_pandas_object(frame,index=False)
+    return int(hashes.iloc[te].isin(hashes.iloc[tr]).sum())
+
+features_only = count_matching_rows(raw.iloc[:,:78])
+exact = count_matching_rows(raw.iloc[:,:79])
+print('Test rows with a training feature match:',features_only)
+print('Test rows with a training feature + label match:',exact)
+print('Naive test rows:',len(te))
+print('Exact-match rate:',f'{exact/len(te):.3%}')
+
+
+# %%
+audit_columns = pd.read_csv(RESULTS_DIR/'results/columns.csv')
+cols = audit_columns.loc[audit_columns.copy_of.isna(),'feature'].tolist()
+assert len(cols)==64
 def global_transform(frame):
-    varying=[c for c in cols if frame[c].nunique(dropna=False)>1]
-    data=np.empty((len(frame),len(varying)),dtype='float64',order='F')
-    indicators=[]
+    # Deliberately fit each transform on the entire dataset.
+    varying = [c for c in cols if frame[c].nunique(dropna=False)>1]
+    missing_cols = [c for c in varying
+                    if np.any((frame[c].to_numpy()<0)|~np.isfinite(frame[c].to_numpy()))]
+    matrix = np.empty((len(frame),len(varying)+len(missing_cols)),dtype=np.float64,order='F')
     for j,c in enumerate(varying):
-        a=frame[c].to_numpy(dtype='float64',copy=True)
-        mask=(a<0)|~np.isfinite(a)
+        a = frame[c].to_numpy(dtype=np.float64,copy=True)
+        mask = (a<0)|~np.isfinite(a)
         if mask.any():
-            indicators.append(mask)
-            a[mask]=np.nanmedian(np.where(mask,np.nan,a))
-        data[:,j]=StandardScaler().fit_transform(a[:,None]).ravel()
-    flags=StandardScaler().fit_transform(np.column_stack(indicators))
-    return np.column_stack([data,flags])
-X=global_transform(raw)
+            a[mask] = np.nanmedian(np.where(mask,np.nan,a))
+        matrix[:,j] = StandardScaler().fit_transform(a[:,None]).ravel()
+    for j,c in enumerate(missing_cols,start=len(varying)):
+        a = frame[c].to_numpy()
+        mask = (a<0)|~np.isfinite(a)
+        matrix[:,j] = StandardScaler().fit_transform(mask.astype(np.float64)[:,None]).ravel()
+    return matrix
+
+X = global_transform(raw)
 del raw
-started = perf_counter()
-naive_model.fit(X[tr],y[tr])
-fit_seconds = perf_counter()-started
-naive_cut = choose_threshold(y[va],naive_model.predict_proba(X[va])[:,1])
-print('Leaves:', naive_model.max_leaf_nodes, 'Naive threshold:', naive_cut)
+gc.collect()
+print('Naive feature matrix:',X.shape)
+naive_model = HistGradientBoostingClassifier(**params)
+with threadpool_limits(limits=4):
+    start = time.perf_counter()
+    naive_model.fit(X[tr],y[tr])
+    fit_seconds = time.perf_counter()-start
+    vp = naive_model.predict_proba(X[va])[:,1]
+prec,rec,thr = precision_recall_curve(y[va],vp)
+naive_cut = float(thr[np.argmax(2*prec[:-1]*rec[:-1]/(prec[:-1]+rec[:-1]+1e-15))])
+print('Naive model fit complete. Validation F1 threshold:',naive_cut)
+
 
 # %%
-test_x = X[te]
-started = perf_counter()
-scores = naive_model.predict_proba(test_x)[:,1]
-duration = perf_counter()-started
-labels = y[te]
-pred = scores >= naive_cut
-tn,fp,fn,tp = confusion_matrix(labels,pred,labels=[0,1]).ravel()
+with threadpool_limits(limits=4):
+    X_naive_test = X[te]
+    start = time.perf_counter()
+    probs = naive_model.predict_proba(X_naive_test)[:,1]
+    elapsed = time.perf_counter()-start
+actual = y[te]
+pred = probs>=naive_cut
+tn,fp,fn,tp = confusion_matrix(actual,pred,labels=[0,1]).ravel()
 naive_scores = pd.Series({
-    'PR-AUC (AP)': average_precision_score(labels,scores),
-    'F1': f1_score(labels,pred,zero_division=0),
-    'Precision': precision_score(labels,pred,zero_division=0),
-    'Recall': recall_score(labels,pred,zero_division=0),
-    'FPR': fp/(fp+tn), 'ROC-AUC': roc_auc_score(labels,scores),
-    'Train seconds': fit_seconds, 'Inference seconds / 10k': duration/len(te)*10000,
-    'Threshold': naive_cut})
-assert set(baseline.index)==set(naive_scores.index)
-leakage = pd.DataFrame({'Clean':baseline, 'Naive':naive_scores})
-leakage.loc['Test rows'] = [len(yte),len(te)]
+    'PR-AUC':average_precision_score(actual,probs),
+    'F1':f1_score(actual,pred,zero_division=0),
+    'Precision':precision_score(actual,pred,zero_division=0),
+    'Recall':recall_score(actual,pred,zero_division=0),
+    'FPR':fp/(fp+tn),
+    'ROC-AUC':roc_auc_score(actual,probs),
+    'Training time (s)':fit_seconds,
+    'Inference time per 10,000 flows (s)':elapsed/len(te)*10000,
+    'Threshold':naive_cut
+})
+assert set(clean_scores.index)==set(naive_scores.index)
+leakage = pd.DataFrame({'Clean':clean_scores, 'Naive':naive_scores})
+leakage.loc['Test rows'] = [clean_test_rows,len(te)]
 leakage.loc['Exact copies'] = [0,exact]
-leakage['Naive minus clean'] = leakage.Naive - leakage.Clean
+leakage.loc['Feature-only matches'] = [0,features_only]
+leakage['Naive - clean'] = leakage.Naive - leakage.Clean
 display(leakage)
-print('Largest absolute metric change:',leakage.iloc[:6,2].abs().idxmax())
-leakage.to_csv('results/leakage.csv')
-backup()
+print(leakage.to_string())
+metric_names = ['PR-AUC','F1','Precision','Recall','FPR','ROC-AUC']
+change = leakage.loc[metric_names,'Naive - clean']
+print('Largest absolute metric change:',change.abs().idxmax())
+print('Naive AP minus clean AP:',change['PR-AUC'])
+print('Exact copy rate:',f'{exact/len(te):.3%}')
+leakage.to_csv(SAVE_DIR/'leakage.csv')
+pd.DataFrame([params]).to_csv(SAVE_DIR/'tree_settings.csv',index=False)
+print('Saved to:',SAVE_DIR)
+del X,X_naive_test
+gc.collect()
