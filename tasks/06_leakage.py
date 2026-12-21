@@ -19,7 +19,7 @@ from IPython.display import display
 if not Path('/content/drive/MyDrive').is_dir():
     drive.mount('/content/drive')
 ROOT = Path('/content/drive/MyDrive/DLC_Assignment_1')
-RESULTS_DIR = ROOT / 'Results_20261220_154244'
+
 DATASET = ROOT / 'MachineLearningCSV.zip'
 if not DATASET.is_file():
     matches = list(Path('/content/drive/MyDrive').rglob('MachineLearningCSV*.zip'))
@@ -64,7 +64,6 @@ if has_csv:
     provenance = 'Original Task 5 CSV (full precision): '+str(RESULTS_DIR)
 else:
     print('Upload the ORIGINAL executed Madina notebook: DLC_A1_Colab (1).ipynb')
-    uploaded = files.upload()
     names = [n for n in uploaded if n.endswith('.ipynb')]
     assert len(names)==1, 'Upload one executed .ipynb file.'
     notebook_bytes = uploaded[names[0]]
